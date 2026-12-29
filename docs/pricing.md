@@ -1,5 +1,5 @@
 # Pricing
 
-- group clasess $25 
-- individual classes $100
+- group clasess $35
+- individual classes $90
 
