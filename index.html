@@ -1,85 +1,185 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Respire Studio</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-        }
-        header {
-            background: #333;
-            color: #fff;
-            padding: 1rem;
-            text-align: center;
-        }
-        nav {
-            background: #444;
-            padding: 0.5rem;
-            text-align: center;
-        }
-        nav a {
-            color: #fff;
-            text-decoration: none;
-            margin: 0 1rem;
-        }
-        nav a:hover {
-            text-decoration: underline;
-        }
-        main {
-            max-width: 1200px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
-        footer {
-            background: #333;
-            color: #fff;
-            text-align: center;
-            padding: 1rem;
-            margin-top: 2rem;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Respire Studio offers yoga and Pilates group and individual classes in a calm, welcoming studio setting.">
+  <title>Respire Studio | Yoga &amp; Pilates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles.css">
 </head>
 <body>
-    <header>
-        <h1>Welcome to Respire Studio</h1>
-    </header>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <aside class="studio-alert" id="studio-alert" aria-label="Studio update">
+    <p><strong>Studio update:</strong> Add an ad-hoc class, schedule, or location update here.</p>
+    <button type="button" class="alert-close" aria-label="Dismiss studio update">
+      <span aria-hidden="true">&times;</span>
+    </button>
+  </aside>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Respire Studio home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" role="img"><path d="M24 6c-5 7-8 13-8 19a8 8 0 0 0 16 0c0-6-3-12-8-19Z"/><path d="M24 42c0-8 0-13 0-17"/></svg>
+      </span>
+      <span>Respire <em>Studio</em></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <span class="sr-only">Open menu</span>
+      <span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+      <a href="#group-classes">Group classes</a>
+      <a href="#individual-classes">Individual</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#studio">Studio</a>
+      <a href="#teachers">Teachers</a>
+      <a href="#story">Our story</a>
     </nav>
-    <main>
-        <section id="home">
-            <h2>Respire Studio</h2>
-            <p>This is the home page of your website.</p>
-        </section>
-        <section id="about">
-            <h2>About</h2>
-            <p>Learn more about us here.</p>
-        </section>
-        <section id="services">
-            <h2>Services</h2>
-            <p>Explore our services.</p>
-        </section>
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Get in touch with us.</p>
-        </section>
-    </main>
-    <!-- 
-    <footer>
-        <p>&copy; 2026 Respire Studio Website. All rights reserved.</p>
-    </footer> 
-    -->
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Yoga &amp; Pilates</p>
+        <h1 id="hero-title">A place to move, breathe, and feel at home.</h1>
+        <p class="hero-intro">Thoughtful movement and restorative practice in a calm rural setting.</p>
+        <a class="button" href="#group-classes">Explore classes <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="A tranquil illustration of a light-filled yoga studio">
+        <div class="sun"></div>
+        <div class="window">
+          <span class="window-line"></span>
+          <span class="window-line"></span>
+        </div>
+        <div class="floor"></div>
+        <div class="mat"></div>
+        <div class="plant"><span></span><span></span><span></span></div>
+      </div>
+    </section>
+
+    <section class="section classes-section" id="group-classes" aria-labelledby="group-title">
+      <div class="section-heading">
+        <p class="eyebrow">Move together</p>
+        <h2 id="group-title">Group Classes</h2>
+      </div>
+      <div class="class-grid">
+        <article class="class-card class-card-featured">
+          <div class="class-visual yoga-visual" aria-hidden="true">
+            <div class="arch"></div><div class="person"></div><div class="mat-line"></div>
+          </div>
+          <div class="class-card-copy">
+            <p class="card-kicker">Yoga &amp; Pilates</p>
+            <h3>Practice with others</h3>
+            <p>Shared movement, individual attention, and space to build strength and ease. Suitable for a range of experience levels.</p>
+            <dl class="class-details">
+              <div><dt>Group size</dt><dd>Maximum 9</dd></div>
+              <div><dt>When</dt><dd>Several times daily; weekends</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="class-card" id="individual-classes">
+          <div class="class-visual individual-visual" aria-hidden="true">
+            <div class="leaf leaf-one"></div><div class="leaf leaf-two"></div>
+            <div class="individual-mat"></div>
+          </div>
+          <div class="class-card-copy">
+            <p class="card-kicker">Individual or pair</p>
+            <h3>Individual Classes</h3>
+            <p>Personal yoga or Pilates sessions shaped around your needs, pace, and goals, with teaching for one student or a couple.</p>
+            <dl class="class-details">
+              <div><dt>Group size</dt><dd>1 student or a couple</dd></div>
+              <div><dt>When</dt><dd>Several times daily; weekends</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section pricing-section" id="pricing" aria-labelledby="pricing-title">
+      <div class="section-heading">
+        <p class="eyebrow">Simple pricing</p>
+        <h2 id="pricing-title">Come as you are.</h2>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card">
+          <p>Group class</p>
+          <div class="price"><span>$</span><strong>25</strong></div>
+          <p>Yoga or Pilates in a small group.</p>
+        </article>
+        <article class="price-card price-card-dark">
+          <p>Individual class</p>
+          <div class="price"><span>$</span><strong>100</strong></div>
+          <p>One-to-one or a session for a couple.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section studio-section" id="studio" aria-labelledby="studio-title">
+      <div class="studio-image" role="img" aria-label="Placeholder illustration of a warm studio interior">
+        <div class="ceiling"></div>
+        <div class="beam beam-one"></div><div class="beam beam-two"></div>
+        <div class="garden-window"><span></span><span></span><span></span></div>
+        <div class="studio-floor"></div>
+        <div class="deck"></div>
+      </div>
+      <div class="studio-copy">
+        <p class="eyebrow">The studio</p>
+        <h2 id="studio-title">Warm light. Natural calm.</h2>
+        <p>Our studio is a quiet place for movement, surrounded by views of the garden. Oak wooden floors, a high pyramid ceiling, and soft indirect lighting create a calm, grounded atmosphere.</p>
+        <p>Set within a family wellness resort, Respire is a rural and modern retreat for yoga and Pilates practice.</p>
+        <div class="feature-list" aria-label="Studio features">
+          <span>Oak floors</span><span>Pyramid ceiling</span><span>Garden view</span><span>Garden deck</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section teacher-section" id="teachers" aria-labelledby="teachers-title">
+      <div class="teacher-copy">
+        <p class="eyebrow">Our teacher</p>
+        <h2 id="teachers-title">Daniela Vizner</h2>
+        <p class="teacher-lead">Experience-led teaching, with an emphasis on careful movement and a welcoming approach.</p>
+        <p>Daniela brings extensive experience in Iyengar Yoga and Pilates, including reformer and mat work. Classes are guided with attention to alignment, steady practice, and the individual needs of each student.</p>
+        <ul class="teacher-specialties">
+          <li>Iyengar Yoga</li>
+          <li>Pilates reformer</li>
+          <li>Pilates mat</li>
+        </ul>
+      </div>
+      <div class="teacher-portrait" role="img" aria-label="Placeholder portrait area for Daniela Vizner">
+        <div class="portrait-sun"></div>
+        <div class="portrait-figure"><span></span></div>
+        <p>Portrait to come</p>
+      </div>
+    </section>
+
+    <section class="story-section" id="story" aria-labelledby="story-title">
+      <div class="story-inner">
+        <p class="eyebrow">Our story</p>
+        <h2 id="story-title">A dream brought to life.</h2>
+        <div class="story-columns">
+          <p>Respire Studio began as a simple wish: to create a calm place where people could move, breathe, and reconnect. A space that feels considered and personal, yet open to everyone.</p>
+          <p>Set in a rural but modern environment and part of a family wellness resort, the studio brings together nature, thoughtful practice, and the pleasure of slowing down.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top" aria-label="Back to top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><path d="M24 6c-5 7-8 13-8 19a8 8 0 0 0 16 0c0-6-3-12-8-19Z"/><path d="M24 42c0-8 0-13 0-17"/></svg>
+      </span>
+      <span>Respire <em>Studio</em></span>
+    </a>
+    <p>Yoga &amp; Pilates</p>
+    <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">&uarr;</span></a>
+  </footer>
+
+  <script src="src/main.js"></script>
 </body>
 </html>
