@@ -113,6 +113,7 @@ button, input { font: inherit; }
 .teacher-section { display:grid;grid-template-columns:.9fr 1.1fr;gap:7vw;background:var(--forest);color:white;padding-left:10vw;padding-right:10vw; }
 .teacher-copy { align-self:center; }
 .teacher-lead { font-family:var(--serif);font-size:25px;line-height:1.35;margin:24px 0 18px; }
+.teacher-quote { margin:24px 0 0;padding:18px 0 18px 22px;border-left:1px solid rgba(255,255,255,.5);font-family:var(--serif);font-size:22px;line-height:1.35; }
 .teacher-copy > p:not(.eyebrow):not(.teacher-lead) { max-width:560px;color:rgba(255,255,255,.78); }
 .teacher-specialties { list-style:none;padding:0;margin:32px 0 0;display:flex;flex-wrap:wrap;gap:8px; }
 .teacher-specialties li { border:1px solid rgba(255,255,255,.28);border-radius:30px;padding:7px 13px;font-size:12px; }
