@@ -94,7 +94,8 @@ button, input { font: inherit; }
 .pricing-section { background: var(--sage-light); }
 .pricing-grid { display:grid;grid-template-columns:1fr 1fr;max-width:840px;margin:0 auto; }
 .price-card { min-height:310px;padding:50px 56px;border:1px solid rgba(36,55,47,.25);display:flex;flex-direction:column;justify-content:center; }
-.price-card:first-child { border-right:0; }
+.price-card:nth-child(odd) { border-right:0; }
+.price-card:nth-child(-n+2) { border-bottom:0; }
 .price-card-dark { background:var(--forest);color:white; }
 .price-card > p:first-child { text-transform:uppercase;letter-spacing:.15em;font-size:11px;margin:0 0 18px; }
 .price-card > p:last-child { margin:18px 0 0; }
@@ -170,7 +171,8 @@ button, input { font: inherit; }
   .class-details { gap:16px; }
   .pricing-grid { grid-template-columns:1fr; }
   .price-card { min-height:260px;padding:38px 32px; }
-  .price-card:first-child { border-right:1px solid rgba(36,55,47,.25);border-bottom:0; }
+  .price-card:nth-child(odd) { border-right:1px solid rgba(36,55,47,.25); }
+  .price-card:not(:last-child) { border-bottom:0; }
   .studio-section { padding:0 0 78px; }
   .studio-image { height:400px; }
   .studio-copy { padding:55px 24px 0; }
