@@ -70,7 +70,8 @@ button, input { font: inherit; }
 .class-card { background: var(--cream); border: 1px solid var(--line); }
 .class-card-featured { display: grid; grid-template-columns: 52% 48%; min-height: 480px; }
 .class-visual { position: relative; overflow: hidden; min-height: 280px; }
-.yoga-visual { background: linear-gradient(135deg, #b7c2b0, #71866f); }
+.yoga-visual { margin:0; }
+.yoga-visual img { width:100%;height:100%;object-fit:cover;object-position:center; }
 .arch { position:absolute; width:58%; height:82%; left:21%; bottom:-16%; border-radius:50% 50% 0 0; border:16px solid rgba(247,244,236,.72); border-bottom:0; }
 .person { position:absolute; z-index:2; width:46px;height:150px;border-radius:40px 40px 12px 12px;background:#344c40;left:47%;bottom:21%; }
 .person::before { content:"";position:absolute;width:50px;height:50px;border:10px solid #344c40;border-top:0;border-radius:0 0 50px 50px;left:-54px;top:82px;transform:rotate(18deg); }

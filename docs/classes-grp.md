@@ -13,3 +13,4 @@
 | Friday | — | — |
 | Saturday | 8:30am–10am | — |
 | Sunday | — | — |
+* Change the group classes picture to [Studio 3](../src/assets/Studio%203.jpg)
