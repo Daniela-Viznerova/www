@@ -117,12 +117,8 @@ button, input { font: inherit; }
 .teacher-copy > p:not(.eyebrow):not(.teacher-lead) { max-width:560px;color:rgba(255,255,255,.78); }
 .teacher-specialties { list-style:none;padding:0;margin:32px 0 0;display:flex;flex-wrap:wrap;gap:8px; }
 .teacher-specialties li { border:1px solid rgba(255,255,255,.28);border-radius:30px;padding:7px 13px;font-size:12px; }
-.teacher-portrait { height:560px;position:relative;overflow:hidden;background:#c5cdb9;display:flex;align-items:flex-end;justify-content:center;color:var(--ink); }
-.portrait-sun { position:absolute;width:300px;height:300px;border-radius:50%;background:rgba(250,239,193,.72);top:50px; }
-.portrait-figure { position:absolute;width:230px;height:380px;bottom:-20px;border-radius:120px 120px 20px 20px;background:#7d8e78; }
-.portrait-figure::before { content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:#d4c1a5;left:55px;top:-76px;box-shadow:0 -8px 0 #6a4f3d; }
-.portrait-figure span { position:absolute;width:170px;height:20px;border-radius:20px;background:#e4e0cf;left:30px;bottom:90px; }
-.teacher-portrait p { position:absolute;z-index:3;bottom:12px;font-size:11px;text-transform:uppercase;letter-spacing:.14em; }
+.teacher-portrait { height:560px;overflow:hidden;background:#c5cdb9; }
+.teacher-portrait img { width:100%;height:100%;object-fit:cover;object-position:center 38%; }
 
 .story-section { padding:130px 7vw;background:var(--paper); }
 .story-inner { max-width:1100px;margin:auto; }
