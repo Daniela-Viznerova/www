@@ -90,6 +90,13 @@ button, input { font: inherit; }
 .class-card:not(.class-card-featured) { display:flex;flex-direction:column; }
 .class-card:not(.class-card-featured) .class-visual { min-height:220px; }
 .class-card:not(.class-card-featured) .class-card-copy { flex:1;padding:36px; }
+.class-schedule { margin-top:48px; }
+.class-schedule h3 { margin:0 0 20px;font-family:var(--serif);font-size:34px;font-weight:400; }
+.class-schedule table { width:100%;border-collapse:collapse;background:var(--cream); }
+.class-schedule th,.class-schedule td { padding:14px 18px;border:1px solid var(--line);text-align:left; }
+.class-schedule thead th { text-transform:uppercase;letter-spacing:.12em;font-size:11px;background:var(--sage-light); }
+.class-schedule tbody th { font-family:var(--serif);font-size:18px;font-weight:400; }
+.class-schedule td { font-size:14px; }
 
 .pricing-section { background: var(--sage-light); }
 .pricing-grid { display:grid;grid-template-columns:1fr 1fr;max-width:840px;margin:0 auto; }
@@ -169,6 +176,10 @@ button, input { font: inherit; }
   .class-card-copy { padding:32px 24px; }
   .class-card h3 { font-size:38px; }
   .class-details { gap:16px; }
+  .class-schedule { margin-top:36px;overflow-x:auto; }
+  .class-schedule h3 { font-size:32px; }
+  .class-schedule table { min-width:520px; }
+  .class-schedule th,.class-schedule td { padding:12px 14px; }
   .pricing-grid { grid-template-columns:1fr; }
   .price-card { min-height:260px;padding:38px 32px; }
   .price-card:nth-child(odd) { border-right:1px solid rgba(36,55,47,.25); }
