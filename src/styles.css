@@ -117,8 +117,8 @@ button, input { font: inherit; }
 .teacher-copy > p:not(.eyebrow):not(.teacher-lead) { max-width:560px;color:rgba(255,255,255,.78); }
 .teacher-specialties { list-style:none;padding:0;margin:32px 0 0;display:flex;flex-wrap:wrap;gap:8px; }
 .teacher-specialties li { border:1px solid rgba(255,255,255,.28);border-radius:30px;padding:7px 13px;font-size:12px; }
-.teacher-portrait { height:560px;overflow:hidden;background:#c5cdb9; }
-.teacher-portrait img { width:100%;height:100%;object-fit:cover;object-position:center 38%; }
+.teacher-portrait { overflow:hidden;background:#c5cdb9; }
+.teacher-portrait img { width:100%;height:auto;object-fit:initial; }
 
 .story-section { padding:130px 7vw;background:var(--paper); }
 .story-inner { max-width:1100px;margin:auto; }
@@ -176,7 +176,6 @@ button, input { font: inherit; }
   .studio-copy { padding:55px 24px 0; }
   .studio-copy h2,.teacher-copy h2 { font-size:48px; }
   .teacher-section { grid-template-columns:1fr;padding:78px 24px 24px; }
-  .teacher-portrait { height:430px; }
   .story-section { padding:78px 24px; }
   .story-inner h2 { font-size:48px; }
   .story-columns { grid-template-columns:1fr;gap:20px; }
